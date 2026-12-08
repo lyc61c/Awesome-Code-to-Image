@@ -65,14 +65,16 @@ CATEGORIES = [
 ]
 
 
-def venue_badge(venue: str) -> str:
+import html
+
+def venue_badge_html(venue: str) -> str:
     color = "64748B"
     for prefix, c in VENUE_COLORS.items():
         if prefix.lower() in venue.lower():
             color = c
             break
     enc = urllib.parse.quote(venue.replace("-", "--"))
-    return f"![{venue}](https://img.shields.io/badge/{enc}-{color}?style=flat-square)"
+    return f'<img src="https://img.shields.io/badge/{enc}-{color}?style=flat-square" alt="{html.escape(venue)}"/>'
 
 
 def primary_link(p: dict) -> str:
@@ -85,54 +87,75 @@ def primary_link(p: dict) -> str:
     return "#"
 
 
-def build_badges_line(p: dict) -> str:
-    parts = [venue_badge(p["venue"]), f"`{p['date']}`"]
+def build_badges_html(p: dict) -> str:
+    parts = [venue_badge_html(p["venue"]), f"<code>{html.escape(p['date'])}</code>"]
     if p.get("arxiv"):
         aid = p["arxiv"]
         parts.append(
-            f"[![arXiv](https://img.shields.io/badge/arXiv-{aid}-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/{aid})"
+            f'<a href="https://arxiv.org/abs/{aid}"><img src="https://img.shields.io/badge/arXiv-{aid}-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a>'
         )
     if p.get("github"):
         gh = p["github"]
         parts.append(
-            f"[![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/{gh})"
+            f'<a href="https://github.com/{gh}"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a>'
         )
         parts.append(
-            f"[![Stars](https://img.shields.io/github/stars/{gh}?style=flat-square&color=F59E0B&label=%E2%98%85)](https://github.com/{gh}/stargazers)"
+            f'<a href="https://github.com/{gh}/stargazers"><img src="https://img.shields.io/github/stars/{gh}?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a>'
         )
     if p.get("project"):
+        proj = html.escape(p["project"], quote=True)
         parts.append(
-            f"[![Project](https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&logo=googlechrome&logoColor=white)]({p['project']})"
+            f'<a href="{proj}"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a>'
         )
     if p.get("hf"):
+        hf_url = html.escape(p["hf"], quote=True)
         parts.append(
-            f"[![HuggingFace](https://img.shields.io/badge/HuggingFace-Resource-FFD21E?style=flat-square&logo=huggingface&logoColor=000)]({p['hf']})"
+            f'<a href="{hf_url}"><img src="https://img.shields.io/badge/HuggingFace-Resource-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=000" alt="HuggingFace"/></a>'
         )
     return " ".join(parts)
 
 
 def render_paper_table(papers: list[dict], lang: str) -> str:
     col_left = "Preview" if lang == "en" else "主图预览"
-    col_right = "Paper, Resources & Brief Introduction" if lang == "en" else "论文信息、开源链接与核心简介"
-    lines = [
-        f"| {col_left} | {col_right} |",
-        "|:---:|:---|",
+    col_right = "Paper, Resources &amp; Brief Introduction" if lang == "en" else "论文信息、开源链接与核心简介"
+    kw_label = "Keywords:" if lang == "en" else "核心标签："
+    nbsp_pad = "&nbsp;" * 34
+    rows = [
+        '<table>',
+        '  <thead>',
+        '    <tr>',
+        f'      <th width="52%" align="center">{nbsp_pad}{col_left}{nbsp_pad}</th>',
+        f'      <th width="48%" align="left">{col_right}</th>',
+        '    </tr>',
+        '  </thead>',
+        '  <tbody>',
     ]
     for p in papers:
-        url = primary_link(p)
+        url = html.escape(primary_link(p), quote=True)
         teaser = f"assets/teasers/{p['slug']}.jpg"
-        preview_html = f'<a href="{url}"><img src="{teaser}" width="300" alt="{p["slug"]}"/></a>'
-        badges = build_badges_line(p)
-        tags_str = " · ".join(f"`{t}`" for t in p["tags"])
-        summary = p["summary_en"] if lang == "en" else p["summary_zh"]
-        cell = (
-            f"**[{p['title']}]({url})**<br/>"
-            f"{badges}<br/>"
-            f"<sub>**Keywords:** {tags_str}</sub><br/><br/>"
-            f"{summary}"
-        )
-        lines.append(f"| {preview_html} | {cell} |")
-    return "\n".join(lines)
+        title_esc = html.escape(p["title"])
+        badges = build_badges_html(p)
+        tags_html = " · ".join(f"<code>{html.escape(t)}</code>" for t in p["tags"])
+        raw_summary = p["summary_en"] if lang == "en" else p["summary_zh"]
+        # Convert inline backtick code spans in summary to <code>...</code>
+        import re as _re
+        summary_html = _re.sub(r"`([^`]+)`", lambda m: f"<code>{html.escape(m.group(1))}</code>", html.escape(raw_summary))
+        rows.extend([
+            '    <tr>',
+            f'      <td width="52%" align="center" valign="middle"><a href="{url}"><img src="{teaser}" width="480" alt="{html.escape(p["slug"])}"/></a></td>',
+            '      <td width="48%" align="left" valign="top">',
+            f'        <a href="{url}"><b>{title_esc}</b></a><br/>',
+            f'        {badges}<br/>',
+            f'        <sub><b>{kw_label}</b> {tags_html}</sub><br/><br/>',
+            f'        {summary_html}',
+            '      </td>',
+            '    </tr>',
+        ])
+    rows.extend([
+        '  </tbody>',
+        '</table>',
+    ])
+    return "\n".join(rows)
 
 
 BENCHMARKS_EN = """| Benchmark / Dataset | Year | Modality & Code Target | Scale / Tasks | Highlights & Links |
