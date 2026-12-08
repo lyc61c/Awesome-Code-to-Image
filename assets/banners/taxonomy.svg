@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-label="Taxonomy of Code-to-Image Research">
+  <defs>
+    <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Light Card Background (100% legible in both GitHub Light & Dark Mode) -->
+  <rect x="0" y="0" width="1280" height="540" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header Banner -->
+  <rect x="24" y="20" width="1232" height="64" rx="12" fill="url(#headGrad)"/>
+  <text x="640" y="48" text-anchor="middle" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">
+    Taxonomy of Code-Driven Image &amp; Visual Generation (Code-to-Image)
+  </text>
+  <text x="640" y="70" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    Executable Programs as Controllable Canvas, Visual Language-of-Thought, and Editable Representation
+  </text>
+
+  <!-- Connectors from Header to 5 Pillars -->
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none">
+    <path d="M 640 84 L 640 102"/>
+    <path d="M 140 102 L 1140 102"/>
+    <path d="M 140 102 L 140 118"/>
+    <path d="M 390 102 L 390 118"/>
+    <path d="M 640 102 L 640 118"/>
+    <path d="M 890 102 L 890 118"/>
+    <path d="M 1140 102 L 1140 118"/>
+  </g>
+
+  <!-- PILLAR 1: Code-as-Canvas & Hybrid Agentic -->
+  <g transform="translate(24, 118)">
+    <rect x="0" y="0" width="234" height="310" rx="12" fill="#FFFFFF" stroke="#EC4899" stroke-width="1.8"/>
+    <rect x="0" y="0" width="234" height="48" rx="12" fill="#FDF2F8"/>
+    <rect x="0" y="36" width="234" height="12" fill="#FDF2F8"/>
+    <text x="117" y="22" text-anchor="middle" fill="#9D174D" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="800">I. Code-as-Canvas</text>
+    <text x="117" y="39" text-anchor="middle" fill="#BE185D" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" font-weight="600">&amp; Hybrid Agentic Synthesis</text>
+
+    <rect x="12" y="58" width="210" height="34" rx="6" fill="#FFF1F2"/>
+    <text x="117" y="79" text-anchor="middle" fill="#881337" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Prompt → Code Sketch → T2I/Edit</text>
+
+    <g transform="translate(14, 108)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#334155">
+      <text x="0" y="0" font-weight="700" fill="#0F172A">Key Mechanisms:</text>
+      <text x="0" y="19">• Code layout + Neural texture</text>
+      <text x="0" y="37">• Exact text &amp; object counting</text>
+      <text x="0" y="55">• Decoupled editable layers</text>
+
+      <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
+      <text x="0" y="104" fill="#BE185D" font-weight="600">• GenClaw (2026)</text>
+      <text x="0" y="122" fill="#BE185D" font-weight="600">• Editable Visual Design (2026)</text>
+      <text x="0" y="140">• Nemotron-VisualCreation</text>
+      <text x="0" y="158">• CoCo (ECCV'26) · Vec2Pix</text>
+      <text x="0" y="176">• AutoFigure · Chat2SVG</text>
+    </g>
+  </g>
+
+  <!-- PILLAR 2: Pure Programmatic Drawing -->
+  <g transform="translate(273, 118)">
+    <rect x="0" y="0" width="234" height="310" rx="12" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.8"/>
+    <rect x="0" y="0" width="234" height="48" rx="12" fill="#EEF2FF"/>
+    <rect x="0" y="36" width="234" height="12" fill="#EEF2FF"/>
+    <text x="117" y="22" text-anchor="middle" fill="#312E81" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="800">II. Pure Programmatic</text>
+    <text x="117" y="39" text-anchor="middle" fill="#4338CA" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" font-weight="600">&amp; Agentic Drawing</text>
+
+    <rect x="12" y="58" width="210" height="34" rx="6" fill="#EEF2FF"/>
+    <text x="117" y="79" text-anchor="middle" fill="#312E81" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Prompt → JS/Canvas/p5 → Image</text>
+
+    <g transform="translate(14, 108)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#334155">
+      <text x="0" y="0" font-weight="700" fill="#0F172A">Key Mechanisms:</text>
+      <text x="0" y="19">• Deterministic browser render</text>
+      <text x="0" y="37">• Image+Program GRPO rewards</text>
+      <text x="0" y="55">• Visual Language-of-Thought</text>
+
+      <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
+      <text x="0" y="104" fill="#4338CA" font-weight="600">• Pictor-27B / CIG (2026)</text>
+      <text x="0" y="122" fill="#4338CA" font-weight="600">• AgentDrawBench (2026)</text>
+      <text x="0" y="140">• MaLiang-Harness (2026)</text>
+      <text x="0" y="158">• JanusCoder · VinciCoder</text>
+      <text x="0" y="176">• SGP-RL · SketchAgent</text>
+    </g>
+  </g>
+
+  <!-- PILLAR 3: Vector Graphics & SVG Generation -->
+  <g transform="translate(523, 118)">
+    <rect x="0" y="0" width="234" height="310" rx="12" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.8"/>
+    <rect x="0" y="0" width="234" height="48" rx="12" fill="#F0F9FF"/>
+    <rect x="0" y="36" width="234" height="12" fill="#F0F9FF"/>
+    <text x="117" y="22" text-anchor="middle" fill="#0C4A6E" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="800">III. Vector Graphics</text>
+    <text x="117" y="39" text-anchor="middle" fill="#0284C7" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" font-weight="600">&amp; SVG Code Synthesis</text>
+
+    <rect x="12" y="58" width="210" height="34" rx="6" fill="#E0F2FE"/>
+    <text x="117" y="79" text-anchor="middle" fill="#075985" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Text/MM → SVG Tokens → Vector</text>
+
+    <g transform="translate(14, 108)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#334155">
+      <text x="0" y="0" font-weight="700" fill="#0F172A">Key Mechanisms:</text>
+      <text x="0" y="19">• Compact coordinate tokens</text>
+      <text x="0" y="37">• Drawing-with-Thought + RL</text>
+      <text x="0" y="55">• Introspective render critique</text>
+
+      <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
+      <text x="0" y="104" fill="#0284C7" font-weight="600">• OmniSVG (NeurIPS'25)</text>
+      <text x="0" y="122" fill="#0284C7" font-weight="600">• DuetSVG · IntroSVG (CVPR'26)</text>
+      <text x="0" y="140">• Reason-SVG · InternSVG</text>
+      <text x="0" y="158">• Render-in-the-Loop · RULER</text>
+      <text x="0" y="176">• LLM4SVG · SVGDreamer++</text>
+    </g>
+  </g>
+
+  <!-- PILLAR 4: Vision-to-Code & Inverse Graphics -->
+  <g transform="translate(773, 118)">
+    <rect x="0" y="0" width="234" height="310" rx="12" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8"/>
+    <rect x="0" y="0" width="234" height="48" rx="12" fill="#ECFDF5"/>
+    <rect x="0" y="36" width="234" height="12" fill="#ECFDF5"/>
+    <text x="117" y="22" text-anchor="middle" fill="#064E3B" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="800">IV. Vision-to-Code &amp;</text>
+    <text x="117" y="39" text-anchor="middle" fill="#059669" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" font-weight="600">Inverse Graphics RL</text>
+
+    <rect x="12" y="58" width="210" height="34" rx="6" fill="#D1FAE5"/>
+    <text x="117" y="79" text-anchor="middle" fill="#065F46" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">Image/Video → Code ↔ Render</text>
+
+    <g transform="translate(14, 108)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#334155">
+      <text x="0" y="0" font-weight="700" fill="#0F172A">Key Mechanisms:</text>
+      <text x="0" y="19">• DINO + Depth consistency RL</text>
+      <text x="0" y="37">• Optical compression + MoE</text>
+      <text x="0" y="55">• Render-Diff-Correct loops</text>
+
+      <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
+      <text x="0" y="104" fill="#059669" font-weight="600">• CodingDINO (2026)</text>
+      <text x="0" y="122" fill="#059669" font-weight="600">• Unlimited-SVG (2026)</text>
+      <text x="0" y="140">• Lang-SVG (NeurIPS'26)</text>
+      <text x="0" y="158">• RefineSVG · DrawAI · VFIG</text>
+      <text x="0" y="176">• VCode · RLRF · StarVector</text>
+    </g>
+  </g>
+
+  <!-- PILLAR 5: Structured Visual Artifacts -->
+  <g transform="translate(1022, 118)">
+    <rect x="0" y="0" width="234" height="310" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect x="0" y="0" width="234" height="48" rx="12" fill="#FFFBEB"/>
+    <rect x="0" y="36" width="234" height="12" fill="#FFFBEB"/>
+    <text x="117" y="22" text-anchor="middle" fill="#78350F" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="13.5" font-weight="800">V. Domain-Specialized</text>
+    <text x="117" y="39" text-anchor="middle" fill="#D97706" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="11.5" font-weight="600">Structured Visuals</text>
+
+    <rect x="12" y="58" width="210" height="34" rx="6" fill="#FEF3C7"/>
+    <text x="117" y="79" text-anchor="middle" fill="#92400E" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">TikZ · Chart · UI · Slide · 3D</text>
+
+    <g transform="translate(14, 108)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12" fill="#334155">
+      <text x="0" y="0" font-weight="700" fill="#0F172A">Key Mechanisms:</text>
+      <text x="0" y="19">• Scientific figures &amp; plots</text>
+      <text x="0" y="37">• Executable HTML/GUI &amp; posters</text>
+      <text x="0" y="55">• Procedural Blender &amp; 3D scenes</text>
+
+      <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
+      <text x="0" y="104" fill="#D97706" font-weight="600">• 3DCodeVerse · BlenderFORGE</text>
+      <text x="0" y="122" fill="#D97706" font-weight="600">• TikZilla · OmniDiagram</text>
+      <text x="0" y="140">• VisCoder2 · MM-ReCoder</text>
+      <text x="0" y="158">• Code2World · ScreenCoder</text>
+      <text x="0" y="176">• Paper2Poster · MeshCoder</text>
+    </g>
+  </g>
+
+  <!-- Bottom Shared Infrastructure Bar -->
+  <g transform="translate(24, 446)">
+    <rect x="0" y="0" width="1232" height="72" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+    <rect x="0" y="0" width="250" height="72" rx="12" fill="#0F172A"/>
+    <text x="125" y="33" text-anchor="middle" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="14" font-weight="800">Foundational Infrastructure</text>
+    <text x="125" y="52" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11.5">Benchmarks · Data · Engines</text>
+
+    <g transform="translate(274, 29)" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="12.5" fill="#1E293B">
+      <text x="0" y="0"><tspan font-weight="700" fill="#0F172A">Benchmarks &amp; Corpora:</tspan>  MMSVG-2M · SVG-Stack · SAgoge/SArena · AgentDrawBench · VCode · VFIG-Bench · 3DHarnessBench · ChartMimic · Design2Code</text>
+      <text x="0" y="24"><tspan font-weight="700" fill="#0F172A">Deterministic Engines:</tspan>   Headless Chromium / Playwright · CairoSVG / DiffVG · HTML5 Canvas / p5.js · Three.js · Blender Cycles · PGF/TikZ · Matplotlib</text>
+    </g>
+  </g>
+</svg>
