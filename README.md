@@ -325,7 +325,7 @@ We welcome Pull Requests and Issues! Please see **[CONTRIBUTING.md](CONTRIBUTING
 @misc{awesome_code_to_image_2026,
   title        = {Awesome Code-to-Image: A Curated List of Code-Driven Image Generation, Editable Vector Graphics, and Programmatic Visual Synthesis},
   year         = {2026},
-  howpublished = {\url{https://github.com/YOUR_USERNAME/Awesome-Code-to-Image}}
+  howpublished = {\url{https://github.com/lyc61c/Awesome-Code-to-Image}}
 }
 ```
 
@@ -333,10 +333,10 @@ We welcome Pull Requests and Issues! Please see **[CONTRIBUTING.md](CONTRIBUTING
 
 <div align="center">
 
-<a href="https://star-history.com/#YOUR_USERNAME/Awesome-Code-to-Image&Date">
+<a href="https://star-history.com/#lyc61c/Awesome-Code-to-Image&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=YOUR_USERNAME/Awesome-Code-to-Image&type=Date&theme=dark" />
-    <img src="https://api.star-history.com/svg?repos=YOUR_USERNAME/Awesome-Code-to-Image&type=Date" alt="Star History Chart" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lyc61c/Awesome-Code-to-Image&type=Date&theme=dark" />
+    <img src="https://api.star-history.com/svg?repos=lyc61c/Awesome-Code-to-Image&type=Date" alt="Star History Chart" width="720" />
   </picture>
 </a>
 
