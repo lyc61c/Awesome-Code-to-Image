@@ -11,8 +11,8 @@
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-0F172A?style=flat-square" alt="English"/></a>
   <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-EA580C?style=flat-square" alt="简体中文"/></a>
-  <a href="#papers"><img src="https://img.shields.io/badge/Featured_Works-64-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
-  <a href="#benchmarks"><img src="https://img.shields.io/badge/Benchmarks_%26_Datasets-28%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/Featured_Works-71-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
+  <a href="#benchmarks"><img src="https://img.shields.io/badge/Benchmarks_%26_Datasets-30%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
   <a href="references.bib"><img src="https://img.shields.io/badge/BibTeX-Citations-2563EB?style=flat-square" alt="BibTeX"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-EC4899?style=flat-square" alt="PRs Welcome"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License"/></a>
@@ -40,8 +40,11 @@
 
 ## 🔥 Recent Highlights (2025 – 2026)
 
+- **`[2026.12]`** 🎵 **[Qwen-SVG](https://arxiv.org/abs/2612.15631)** unifies editable typography/calligraphy, vector graphics, CSS/SVG motion, subtitles, and browser-JS-decoded MDCT audio inside a single pure-code SVG file ([GitHub](https://github.com/QwenLM/Qwen-SVG)).
+- **`[2026.12]`** 🧬 **[Code as Pixels](https://arxiv.org/abs/2612.17346)** & **[FigArchitect](https://arxiv.org/abs/2612.16979)** advance localized programmatic control—intervening mid-diffusion with Python pixel edits + region-only re-denoising, and repairing scientific figures at the individual object level.
+- **`[2026.12]`** 🧪 **[Code-Native Visual Intelligence](https://arxiv.org/abs/2612.14575)** & **[PaperAvocado](https://arxiv.org/abs/2612.11037)** decouple canvas expressiveness from visual reasoning across 420 standalone Python/NumPy drawing tasks and compile port-attached academic SVG diagrams.
 - **`[2026.12]`** 🚀 **[Pictor-27B (Code-based Image Generation)](https://arxiv.org/abs/2612.02434)** trains open-weight LLMs with SFT + GRPO and a joint **Image+Program Reward (IPR)** to write browser-rendered JavaScript visuals, matching or beating its teacher mix on GenEval2.
-- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** compresses `2048×2048` images into `1,024` optical tokens and decodes `10,000+` editable SVG tokens in real time with only `~0.5B` activated MoE parameters.
+- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** (& community **[Unlimited-SVG2Real](https://github.com/gulucaptain/Unlimited-SVG2Real)**) compresses `2048×2048` images into `1,024` optical tokens to decode `10,000+` editable SVG tokens with `~0.5B` active MoE parameters.
 - **`[2026.11]`** 🦖 **[CodingDINO](https://arxiv.org/abs/2611.40817)** extends DINO's consistency principle to executable programs across `SVG`, `HTML`, `Three.js`, `Blender`, and animations via multi-turn Agentic RL, ranking #1 on 10 of 12 headline metrics.
 - **`[2026.11]`** 🧩 **[Nemotron-Labs-VisualCreation](https://arxiv.org/abs/2611.31358)** unifies discrete raster tokens and explicit visual programs under a *Pixel as Code* agentic creation and targeted-repair harness.
 - **`[2026.10]`** 🎨 **[How Far Can Coding Agents Go in Visual Generation? (AgentDrawBench)](https://arxiv.org/abs/2610.19025)** systematically probes coding agents across 7 drawing harnesses and formulates the *Visual Language-of-Thought* hypothesis.
@@ -112,7 +115,7 @@ Representing images as **executable code** introduces four transformative proper
 
 <a id="paradigm-1"></a>
 
-### 🖌️ I. Code-as-Canvas & Hybrid Agentic Image Generation (10)
+### 🖌️ I. Code-as-Canvas & Hybrid Agentic Image Generation (12)
 
 > Coding agents author executable visual sketches, layouts, typography, or 3D proxies (`SVG`, `HTML/CSS`, `Matplotlib`, `Three.js`) or orchestrate standalone assets alongside neural image generators—combining symbolic controllability and editable layers with photorealistic rendering.
 
@@ -124,6 +127,24 @@ Representing images as **executable code** introduces four transformative proper
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17346"><img src="assets/teasers/code_as_pixels.jpg" width="480" alt="code_as_pixels"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.17346"><b>Code as Pixels: Language Model Programs for Better Image Diffusion</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.17346"><img src="https://img.shields.io/badge/arXiv-2612.17346-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/Hongyang-Du/code_as_pixels"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/Hongyang-Du/code_as_pixels/stargazers"><img src="https://img.shields.io/github/stars/Hongyang-Du/code_as_pixels?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://hongyang-du.github.io/code_as_pixels/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>Keywords:</b> <code>Python / NumPy Pixel Edits</code> · <code>Mid-Diffusion Intervention</code> · <code>Localized Re-Denoising</code> · <code>Hybrid T2I &amp; Editing</code></sub><br/><br/>
+        Pairs pixel-space Python programs with frozen diffusion denoising inside a unified generation-and-editing loop. Rather than relying solely on prompt rewrites or flat code renders, a VLM writes executable Python edits on intermediate denoised previews to precisely relocate, resize, or reshape objects, then resumes diffusion denoising only on modified regions to seamlessly blend programmatic structure into natural bitmap imagery.
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><img src="assets/teasers/unlimited_svg2real.jpg" width="480" alt="unlimited_svg2real"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><b>Unlimited-SVG2Real: Photorealistic Image Synthesis Guided by Editable SVG Composition</b></a><br/>
+        <img src="https://img.shields.io/badge/Open--Source%202026-10B981?style=flat-square" alt="Open-Source 2026"/> <code>2026.12</code> <a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/gulucaptain/Unlimited-SVG2Real/stargazers"><img src="https://img.shields.io/github/stars/gulucaptain/Unlimited-SVG2Real?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://huggingface.co/gulucaptain/Unlimited-SVG2Image"><img src="https://img.shields.io/badge/HuggingFace-Resource-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=000" alt="HuggingFace"/></a><br/>
+        <sub><b>Keywords:</b> <code>SVG-to-Photorealistic</code> · <code>FLUX.2 Conditioning</code> · <code>Path &amp; Occlusion Control</code> · <code>Code Layout + Neural Texture</code></sub><br/><br/>
+        Demonstrates a lightweight &#x27;code-for-composition, diffusion-for-texture&#x27; workflow that turns structured SVG drawings—preserving explicit path geometry, color palettes, and layer occlusion order—into photorealistic raster PNGs via FLUX.2.
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2611.31358"><img src="assets/teasers/nemotron_visualcreation.jpg" width="480" alt="nemotron_visualcreation"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -221,7 +242,7 @@ Representing images as **executable code** introduces four transformative proper
 
 <a id="paradigm-2"></a>
 
-### ⚡ II. Pure Programmatic Synthesis & Coding Agents as Drawers (10)
+### ⚡ II. Pure Programmatic Synthesis & Coding Agents as Drawers (11)
 
 > Language models and coding agents directly synthesize self-contained drawing programs (`JavaScript / Canvas 2D`, `WebGL`, `SVG`, `p5.js`, `Python`, `Stroke DSLs`) executed by deterministic renderers, scaling visual generation through coding capability, SFT distillation, and reinforcement learning.
 
@@ -233,6 +254,15 @@ Representing images as **executable code** introduces four transformative proper
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14575"><img src="assets/teasers/code_native_vi.jpg" width="480" alt="code_native_vi"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.14575"><b>Code-Native Visual Intelligence</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.14575"><img src="https://img.shields.io/badge/arXiv-2612.14575-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/River-Zhang/cvi-base-harness"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/River-Zhang/cvi-base-harness/stargazers"><img src="https://img.shields.io/github/stars/River-Zhang/cvi-base-harness?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://river-zhang.github.io/code-native-visual-intelligence/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>Keywords:</b> <code>Standalone Python / NumPy</code> · <code>Fixed Canvas Harness</code> · <code>420 Tasks / 9 Domains</code> · <code>Expressiveness vs Reasoning</code></sub><br/><br/>
+        Evaluates whether multimodal LLMs can express visual predictions directly by writing standalone Python/NumPy canvas-drawing programs without invoking external vision models across 420 tasks spanning 9 vision categories. Crucially decouples &#x27;whether the programmatic canvas can express the target&#x27; (via ground-truth oracle reference programs) from &#x27;whether the model can infer what to draw&#x27;.
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02434"><img src="assets/teasers/pictor.jpg" width="480" alt="pictor"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -330,7 +360,7 @@ Representing images as **executable code** introduces four transformative proper
 
 <a id="paradigm-3"></a>
 
-### 🎨 III. Vector Graphics & SVG Code Generation (16)
+### 🎨 III. Vector Graphics & SVG Code Generation (17)
 
 > Autoregressive LLMs/VLMs, compact coordinate tokenizers, structured 'Drawing-with-Thought' reasoning-RL models, and neural/diffusion vector frameworks that generate resolution-independent, human-editable SVG programs.
 
@@ -342,6 +372,15 @@ Representing images as **executable code** introduces four transformative proper
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15631"><img src="assets/teasers/qwen_svg.jpg" width="480" alt="qwen_svg"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.15631"><b>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</b></a><br/>
+        <img src="https://img.shields.io/badge/Tech%20Report%202026-0284C7?style=flat-square" alt="Tech Report 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.15631"><img src="https://img.shields.io/badge/arXiv-2612.15631-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/QwenLM/Qwen-SVG"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/QwenLM/Qwen-SVG/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/Qwen-SVG?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a><br/>
+        <sub><b>Keywords:</b> <code>Pure Code Representation</code> · <code>SVG + CSS Motion + MDCT Audio</code> · <code>Multilingual Calligraphy</code> · <code>Unified Multimodal</code></sub><br/><br/>
+        Unifies vision, language, motion, and audio synthesis into a single pure-code SVG document representation: CodeLanguage (editable <code>&amp;lt;text&amp;gt;</code> typesetting and calligraphic <code>&amp;lt;path&amp;gt;</code> contours), CodeImage (paths and lighting gradients), CodeVideo (CSS/SVG keyframe motion), and CodeAudio (quantized MDCT coefficients decoded into waveforms via inline browser JavaScript).
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2609.25270"><img src="assets/teasers/ruler_svg.jpg" width="480" alt="ruler_svg"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -620,7 +659,7 @@ Representing images as **executable code** introduces four transformative proper
 
 <a id="paradigm-5"></a>
 
-### 📐 V. Domain-Specialized Structured Visual Synthesis (16)
+### 📐 V. Domain-Specialized Structured Visual Synthesis (19)
 
 > Representative landmark works synthesizing domain-specific visual artifacts via `TikZ / draw.io`, `Matplotlib / Vega-Lite`, `HTML / React`, `python-pptx`, and `Blender Python` scene scripts.
 
@@ -632,6 +671,33 @@ Representing images as **executable code** introduces four transformative proper
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16979"><img src="assets/teasers/fig_architect.jpg" width="480" alt="fig_architect"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.16979"><b>FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.16979"><img src="https://img.shields.io/badge/arXiv-2612.16979-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/SGYSY/FigArchitect"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/SGYSY/FigArchitect/stargazers"><img src="https://img.shields.io/github/stars/SGYSY/FigArchitect?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://sgysy.github.io/figarchitect/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>Keywords:</b> <code>Object-Level Editable Figures</code> · <code>Localized Inspect &amp; Repair</code> · <code>SVG / Shapes / Connectors</code> · <code>FigureBench</code></sub><br/><br/>
+        Constructs scientific illustrations as native collections of independently editable objects (panels, shapes, labels, charts, and connectors) governed by explicit readability contracts. When rendered inspection detects crowded labels or missing arrows, the agent repairs only the offending object rather than regenerating the entire SVG, lifting FigureBench scores from 7.419 to 8.468 on the same Qwen backbone.
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.11037"><img src="assets/teasers/paper_avocado.jpg" width="480" alt="paper_avocado"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.11037"><b>PaperAvocado: Text-to-SVG Generation for Academic Illustrations</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.11037"><img src="https://img.shields.io/badge/arXiv-2612.11037-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a><br/>
+        <sub><b>Keywords:</b> <code>Academic Text-to-SVG</code> · <code>Port-Attached Arrow Compiler</code> · <code>Text2SVG-11K &amp; Bench</code> · <code>Topology vs Geometry</code></sub><br/><br/>
+        Translates paper methodology descriptions into editable SVG architecture diagrams by decoupling semantic module/topology prediction from a deterministic port-routing compiler that attaches arrows cleanly to designated anchor ports. Separately evaluates geometric attachment validity vs. semantic connection correctness on Text2SVG-Bench, reaching 54.56 overall vs. 42.58 for the strongest zero-shot proprietary baseline.
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.13330"><img src="assets/teasers/exec_verified_nl2vis.jpg" width="480" alt="exec_verified_nl2vis"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.13330"><b>Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.13330"><img src="https://img.shields.io/badge/arXiv-2612.13330-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/arian47/execution-verified-multiagent-nl2vis"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/arian47/execution-verified-multiagent-nl2vis/stargazers"><img src="https://img.shields.io/github/stars/arian47/execution-verified-multiagent-nl2vis?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://openreview.net/forum?id=lypVVJ4SRj"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>Keywords:</b> <code>Execution-Verified NL2Vis</code> · <code>Multi-Agent Chart Code</code> · <code>VisEval</code> · <code>Render Rate vs Semantic Accuracy</code></sub><br/><br/>
+        Investigates multi-agent orchestration with mandatory runtime execution and structural checks before delivering natural-language-to-visualization (NL2Vis) charts. Highlights the critical evaluation distinction and latency trade-off between raw render success rate (143/150 vs. 140/150 on VisEval) and strict chart-type/data/order correctness (82/150 vs. 81/150 at 51s vs. 9.3s latency).
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2611.10768"><img src="assets/teasers/blenderforge.jpg" width="480" alt="blenderforge"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -789,6 +855,8 @@ Representing images as **executable code** introduces four transformative proper
 
 | Benchmark / Dataset | Year | Modality & Code Target | Scale / Tasks | Highlights & Links |
 |:---|:---:|:---|:---|:---|
+| **CVI-Bench (Code-Native VI)** | `2026.12` | `Standalone Python / NumPy Canvas` | 420 tasks across 9 vision categories | Separates canvas expressiveness (via oracle reference programs) from model visual reasoning · [arXiv](https://arxiv.org/abs/2612.14575) · [GitHub](https://github.com/River-Zhang/cvi-base-harness) |
+| **Text2SVG-11K & Text2SVG-Bench** | `2026.12` | `Academic Text → Editable SVG` | 11K diagrams + port-routing benchmark | Decouples geometric arrow attachment validity from semantic connection accuracy · [arXiv](https://arxiv.org/abs/2612.11037) |
 | **GenEval2 / CIG Suite** | `2026.12` | `JS / Canvas2D / SVG / WebGL` | 800 compositional prompts + 35K SFT programs | Compositional T2I evaluation & teacher program suite for Code-based Image Generation · [Paper](https://arxiv.org/abs/2612.02434) · [Page](https://codeimagegen.github.io/) |
 | **SVGFaith** | `2026.11` | `Text-to-SVG Evaluation` | Controlled & human-rated SVG pairs | Two-layer meta-evaluation testing whether SVG metrics capture fine-grained prompt faithfulness · [arXiv](https://arxiv.org/abs/2611.06048) |
 | **AgentDrawBench** | `2026.10` | `Canvas2D / SVG / Shapes / Blender` | 200 prompts across 7 visual families | Evaluates structural checklists, 10 perceptual rubrics, and holistic win rates of coding agents · [arXiv](https://arxiv.org/abs/2610.19025) · [Page](https://hengguangzhou.github.io/0shotdrawer/) |
@@ -840,6 +908,7 @@ Representing images as **executable code** introduces four transformative proper
 | **PGF / TikZ & Penrose** | Scientific Vector DSLs | `LaTeX TikZ / Declarative Math DSL` → `Vector PDF / SVG` | Publication-grade mathematical and scientific diagram compilers (AutomaTikZ, DeTikZify, TikZilla, Feynman) | [PGF/TikZ](https://github.com/pgf-tikz/pgf) · [Penrose](https://github.com/penrose/penrose) |
 | **Matplotlib / Vega-Lite / D3.js** | Data Visualization | `Python / JSON Spec / Data-Driven DOM` → `Charts` | Standard programmatic plotting backends for CoCo, MatPlotAgent, VisCoder2, and MM-ReCoder | [Matplotlib](https://github.com/matplotlib/matplotlib) · [Vega-Lite](https://github.com/vega/vega-lite) · [D3.js](https://github.com/d3/d3) |
 | **draw.io (`mxGraph`) & Mermaid** | Structured Diagram XML/DSL | `XML / Markdown Graph Spec` → `Editable Diagrams` | Node-edge layout engines with native human GUI editors used in AutoFigure, Crafter, SAGE, and OmniDiagram | [draw.io](https://github.com/jgraph/drawio) · [Mermaid](https://github.com/mermaid-js/mermaid) |
+| **iso-topology** | 2.5D Isometric Architecture SVG | `D2 / YAML / JSON + Project State` → `Isometric SVG` | Renders structured specs into 2.5D architecture SVGs with axis-isolated layout edits and persistent project-file handoff between humans and coding agents | [GitHub](https://github.com/NexusFox88/iso-topology) · [Docs](https://iso-topology.mintlify.site/agent/skill-handoff) |
 | **`python-pptx` & Slidev** | Editable Deck / Poster Engines | `Python / HTML-Markdown` → `Native PPTX / PDF` | Deterministic layout compilers producing print-ready, element-editable posters and slides (Paper2Poster, PPTAgent, AutoPresent) | [python-pptx](https://github.com/scanny/python-pptx) · [Slidev](https://github.com/slidevjs/slidev) |
 
 <p align="right"><a href="#toc">↑ Back to Top</a></p>

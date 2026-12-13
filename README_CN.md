@@ -11,8 +11,8 @@
 <p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-0F172A?style=flat-square" alt="English"/></a>
   <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-EA580C?style=flat-square" alt="简体中文"/></a>
-  <a href="#papers"><img src="https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E5%B7%A5%E4%BD%9C-64-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
-  <a href="#benchmarks"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9B%86-28%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E5%B7%A5%E4%BD%9C-71-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
+  <a href="#benchmarks"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9B%86-30%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
   <a href="references.bib"><img src="https://img.shields.io/badge/BibTeX-%E4%B8%80%E9%94%AE%E5%BC%95%E7%94%A8-2563EB?style=flat-square" alt="BibTeX"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-EC4899?style=flat-square" alt="PRs Welcome"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License"/></a>
@@ -36,12 +36,15 @@
 
 > [!TIP]
 > **🔥 仓库导览：用可执行代码重塑视觉生成与表征！**
-> 不同于将图像生成完全寄托于黑盒扩散/像素自回归采样，**Code-to-Image（代码驱动视觉生成）** 让大语言模型、多模态模型与 Coding Agent 通过编写可执行程序（`SVG`、`HTML/CSS`、`Canvas 2D`、`WebGL`、`Three.js`、`Blender Python`、`TikZ`、`Matplotlib`）来**规划、构建、逆向重建与精细编辑视觉世界**。本仓库精选 **64 项代表性工作**，每项工作均配有**高清论文主图预览**、**论文/代码/主页/模型徽章**与**精炼中文导读**（同时提供 [English](README.md) 与 [简体中文](README_CN.md) 双语版本）。
+> 不同于将图像生成完全寄托于黑盒扩散/像素自回归采样，**Code-to-Image（代码驱动视觉生成）** 让大语言模型、多模态模型与 Coding Agent 通过编写可执行程序（`SVG`、`HTML/CSS`、`Canvas 2D`、`WebGL`、`Three.js`、`Blender Python`、`TikZ`、`Matplotlib`）来**规划、构建、逆向重建与精细编辑视觉世界**。本仓库精选 **71 项代表性工作**，每项工作均配有**高清论文主图预览**、**论文/代码/主页/模型徽章**与**精炼中文导读**（同时提供 [English](README.md) 与 [简体中文](README_CN.md) 双语版本）。
 
 ## 🔥 近期重磅进展（2025 – 2026）
 
+- **`[2026.12]`** 🎵 **[Qwen-SVG](https://arxiv.org/abs/2612.15631)** 将排版/书法、矢量图形、关键帧动画、字幕及经浏览器 JavaScript 解码的 MDCT 声音统一在单个可直接打开的可编辑 SVG 源码文件中（[GitHub](https://github.com/QwenLM/Qwen-SVG)）。
+- **`[2026.12]`** 🧬 **[Code as Pixels](https://arxiv.org/abs/2612.17346)** 与 **[FigArchitect](https://arxiv.org/abs/2612.16979)** 推进局部代码级精修——前者在扩散中途用 Python 代码改预览图并仅对改动区继续去噪，后者将科研图拆为独立对象实现免整图重画的定向修复。
+- **`[2026.12]`** 🧪 **[Code-Native Visual Intelligence](https://arxiv.org/abs/2612.14575)** 与 **[PaperAvocado](https://arxiv.org/abs/2612.11037)** 在 420 道独立 Python/NumPy 作画题上解耦“画布表达上限”与“模型推理能力”，并通过端口路由编译器将论文方法文本编译为高连通度 SVG 架构图。
 - **`[2026.12]`** 🚀 **[Pictor-27B (Code-based Image Generation)](https://arxiv.org/abs/2612.02434)** 系统建立基于 JavaScript 浏览器渲染的代码生图（CIG）训练与评测体系，提出同时检视渲染图与源码的 **Image+Program Reward（IPR）** 强化学习奖励，在 GenEval2 上追平并超越教师模型组合。
-- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** 通过光学视觉压缩将 `2048×2048` 图像浓缩为 `1024` 个视觉 Token，配合仅 `~0.5B` 激活参数的轻量 MoE 解码器实时生成超 `10,000` Token 的精细分层可编辑 SVG。
+- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)**（及衍生方案 **[Unlimited-SVG2Real](https://github.com/gulucaptain/Unlimited-SVG2Real)**）通过光学视觉压缩将 `2048×2048` 图像浓缩为 `1024` 个视觉 Token，配合仅 `~0.5B` 激活参数的轻量 MoE 解码器实时生成超 `10,000` Token 的精细分层可编辑 SVG。
 - **`[2026.11]`** 🦖 **[CodingDINO](https://arxiv.org/abs/2611.40817)** 将 DINO 的自监督一致性准则推广到跨 `SVG / HTML / Three.js / Blender / 动画` 的统一智能体强化学习（GRPO）中，在 6 大基准 12 项核心指标中斩获 10 项第一，单次直出即可保留 85.4% 多轮性能。
 - **`[2026.11]`** 🧩 **[Nemotron-Labs-VisualCreation](https://arxiv.org/abs/2611.31358)** 提出 *Pixel as Code* 智能体框架，在同一生成-渲染接口中打通离散视觉 Token 与结构化代码修复。
 - **`[2026.10]`** 🎨 **[How Far Can Coding Agents Go in Visual Generation? (AgentDrawBench)](https://arxiv.org/abs/2610.19025)** 在 7 种程序化绘画接口上全面评测通用编程智能体的零样本作画边界，提出“视觉思维语言（Visual Language-of-Thought）”假说。
@@ -112,7 +115,7 @@
 
 <a id="paradigm-1"></a>
 
-### 🖌️ 一、代码即画布与混合智能体图像生成（Code-as-Canvas & Hybrid Agentic）（10 篇）
+### 🖌️ 一、代码即画布与混合智能体图像生成（Code-as-Canvas & Hybrid Agentic）（12 篇）
 
 > 智能体将可执行代码（`SVG`、`HTML/CSS`、`Matplotlib`、`Three.js`）作为可控中间画布或数字画笔，锁定物体数量、空间排布、精确文字与三维物理规律，再协同图像生成/编辑模型补充光影材质与高真实感细节，或交付图层解耦的可编辑设计工程。
 
@@ -124,6 +127,24 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.17346"><img src="assets/teasers/code_as_pixels.jpg" width="480" alt="code_as_pixels"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.17346"><b>Code as Pixels: Language Model Programs for Better Image Diffusion</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.17346"><img src="https://img.shields.io/badge/arXiv-2612.17346-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/Hongyang-Du/code_as_pixels"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/Hongyang-Du/code_as_pixels/stargazers"><img src="https://img.shields.io/github/stars/Hongyang-Du/code_as_pixels?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://hongyang-du.github.io/code_as_pixels/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>核心标签：</b> <code>Python / NumPy Pixel Edits</code> · <code>Mid-Diffusion Intervention</code> · <code>Localized Re-Denoising</code> · <code>Hybrid T2I &amp; Editing</code></sub><br/><br/>
+        在扩散去噪中途引入可执行 Python 像素操作闭环：多模态模型在扩散中间预览图上直接编写代码精确修改物体位置、数量或几何形状，随后仅对改动局部区域继续去噪以自然融入全图光影材质，兼顾代码级空间控制精度与扩散模型的自然图像先验。
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><img src="assets/teasers/unlimited_svg2real.jpg" width="480" alt="unlimited_svg2real"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><b>Unlimited-SVG2Real: Photorealistic Image Synthesis Guided by Editable SVG Composition</b></a><br/>
+        <img src="https://img.shields.io/badge/Open--Source%202026-10B981?style=flat-square" alt="Open-Source 2026"/> <code>2026.12</code> <a href="https://github.com/gulucaptain/Unlimited-SVG2Real"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/gulucaptain/Unlimited-SVG2Real/stargazers"><img src="https://img.shields.io/github/stars/gulucaptain/Unlimited-SVG2Real?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://huggingface.co/gulucaptain/Unlimited-SVG2Image"><img src="https://img.shields.io/badge/HuggingFace-Resource-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=000" alt="HuggingFace"/></a><br/>
+        <sub><b>核心标签：</b> <code>SVG-to-Photorealistic</code> · <code>FLUX.2 Conditioning</code> · <code>Path &amp; Occlusion Control</code> · <code>Code Layout + Neural Texture</code></sub><br/><br/>
+        探索“代码控构图、扩散补纹理”的轻量化开源方案：利用结构化 SVG 的路径几何、配色与前后遮挡关系严格锁定画面构图，再驱动 FLUX.2 渲染生成具备细腻自然纹理的照片级 PNG 图像。
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2611.31358"><img src="assets/teasers/nemotron_visualcreation.jpg" width="480" alt="nemotron_visualcreation"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -221,7 +242,7 @@
 
 <a id="paradigm-2"></a>
 
-### ⚡ 二、纯程序化图像合成与代码绘画智能体（Programmatic Drawing）（10 篇）
+### ⚡ 二、纯程序化图像合成与代码绘画智能体（Programmatic Drawing）（11 篇）
 
 > 大语言模型与编程智能体直接编写自包含绘图程序（`Canvas 2D`、`WebGL`、`SVG`、`p5.js`、`Python`、笔触语言），经确定性渲染引擎直接输出图像，并通过蒸馏微调、代码+图像联合奖励强化学习（GRPO / IPR）与持久化执行环境持续扩展生图边界。
 
@@ -233,6 +254,15 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.14575"><img src="assets/teasers/code_native_vi.jpg" width="480" alt="code_native_vi"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.14575"><b>Code-Native Visual Intelligence</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.14575"><img src="https://img.shields.io/badge/arXiv-2612.14575-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/River-Zhang/cvi-base-harness"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/River-Zhang/cvi-base-harness/stargazers"><img src="https://img.shields.io/github/stars/River-Zhang/cvi-base-harness?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://river-zhang.github.io/code-native-visual-intelligence/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>核心标签：</b> <code>Standalone Python / NumPy</code> · <code>Fixed Canvas Harness</code> · <code>420 Tasks / 9 Domains</code> · <code>Expressiveness vs Reasoning</code></sub><br/><br/>
+        提出代码原生视觉智能（CVI）基准与执行框架：要求模型在不调用任何外部视觉模型的前提下，仅靠编写独立 Python/NumPy 程序在固定画布上完成 9 大类共 420 项视觉预测与绘制任务，并通过真值参考程序将“代码画布的表达上限”与“模型的视觉推理能力”清晰解耦评测。
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.02434"><img src="assets/teasers/pictor.jpg" width="480" alt="pictor"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -330,7 +360,7 @@
 
 <a id="paradigm-3"></a>
 
-### 🎨 三、矢量图形与 SVG 代码生成（Vector Graphics & SVG Synthesis）（16 篇）
+### 🎨 三、矢量图形与 SVG 代码生成（Vector Graphics & SVG Synthesis）（17 篇）
 
 > 聚焦分辨率无关、结构可编辑的矢量图形生成，涵盖离散参数化 SVG 分词、多模态统一自回归建模、“边思考边绘图（Drawing-with-Thought）”强化学习、渲染自反馈闭环以及扩散分数蒸馏矢量化方法。
 
@@ -342,6 +372,15 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.15631"><img src="assets/teasers/qwen_svg.jpg" width="480" alt="qwen_svg"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.15631"><b>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</b></a><br/>
+        <img src="https://img.shields.io/badge/Tech%20Report%202026-0284C7?style=flat-square" alt="Tech Report 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.15631"><img src="https://img.shields.io/badge/arXiv-2612.15631-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/QwenLM/Qwen-SVG"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/QwenLM/Qwen-SVG/stargazers"><img src="https://img.shields.io/github/stars/QwenLM/Qwen-SVG?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a><br/>
+        <sub><b>核心标签：</b> <code>Pure Code Representation</code> · <code>SVG + CSS Motion + MDCT Audio</code> · <code>Multilingual Calligraphy</code> · <code>Unified Multimodal</code></sub><br/><br/>
+        通义团队发布的纯代码多模态统一生成工作：将排版与书法轮廓（CodeLanguage）、复杂光影矢量图（CodeImage）、关键帧动画（CodeVideo）、字幕以及经浏览器内联 JavaScript 解码合成的量化 MDCT 音频（CodeAudio）全部统一在单个可直接打开的可编辑 SVG 源码文件中。
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2609.25270"><img src="assets/teasers/ruler_svg.jpg" width="480" alt="ruler_svg"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -620,7 +659,7 @@
 
 <a id="paradigm-5"></a>
 
-### 📐 五、垂直领域结构化视觉代码合成（科研配图 · 统计图表 · 前端界面 · 海报 · 3D场景）（16 篇）
+### 📐 五、垂直领域结构化视觉代码合成（科研配图 · 统计图表 · 前端界面 · 海报 · 3D场景）（19 篇）
 
 > 涵盖科学矢量插图（`TikZ` / `draw.io`）、数据可视化图表（`Matplotlib` / `Vega-Lite`）、前端界面与 GUI 世界模型（`HTML/CSS`）、学术海报与幻灯片（`PPTX`）以及三维可编程场景（`Blender Python`）的代表性里程碑工作。
 
@@ -632,6 +671,33 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.16979"><img src="assets/teasers/fig_architect.jpg" width="480" alt="fig_architect"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.16979"><b>FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.16979"><img src="https://img.shields.io/badge/arXiv-2612.16979-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/SGYSY/FigArchitect"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/SGYSY/FigArchitect/stargazers"><img src="https://img.shields.io/github/stars/SGYSY/FigArchitect?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://sgysy.github.io/figarchitect/"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>核心标签：</b> <code>Object-Level Editable Figures</code> · <code>Localized Inspect &amp; Repair</code> · <code>SVG / Shapes / Connectors</code> · <code>FigureBench</code></sub><br/><br/>
+        将科研配图建模为原生可编辑对象集合（面板、图形、文本标签、子图与连接线）：渲染自检发现文字拥挤或连线缺失时，智能体仅需定向修改对应局部对象而无需整图重画，在同一 Qwen 基座上将 FigureBench 渲染评分从 7.419 提升至 8.468。
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.11037"><img src="assets/teasers/paper_avocado.jpg" width="480" alt="paper_avocado"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.11037"><b>PaperAvocado: Text-to-SVG Generation for Academic Illustrations</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.11037"><img src="https://img.shields.io/badge/arXiv-2612.11037-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a><br/>
+        <sub><b>核心标签：</b> <code>Academic Text-to-SVG</code> · <code>Port-Attached Arrow Compiler</code> · <code>Text2SVG-11K &amp; Bench</code> · <code>Topology vs Geometry</code></sub><br/><br/>
+        将论文方法文本转化为可编辑 SVG 学术架构图：模型负责预测模块布局与拓扑连接关系，再由编译器将箭头精确吸附至指定端口；评测上创新性地拆解了“箭头几何上有没有接上”与“逻辑上有没有接对”，在 Text2SVG-Bench 上取得 54.56 综合分（超越最强闭源零样本基线 42.58）。
+      </td>
+    </tr>
+    <tr>
+      <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2612.13330"><img src="assets/teasers/exec_verified_nl2vis.jpg" width="480" alt="exec_verified_nl2vis"/></a></td>
+      <td width="48%" align="left" valign="top">
+        <a href="https://arxiv.org/abs/2612.13330"><b>Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation</b></a><br/>
+        <img src="https://img.shields.io/badge/arXiv%202026-64748B?style=flat-square" alt="arXiv 2026"/> <code>2026.12</code> <a href="https://arxiv.org/abs/2612.13330"><img src="https://img.shields.io/badge/arXiv-2612.13330-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <a href="https://github.com/arian47/execution-verified-multiagent-nl2vis"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code"/></a> <a href="https://github.com/arian47/execution-verified-multiagent-nl2vis/stargazers"><img src="https://img.shields.io/github/stars/arian47/execution-verified-multiagent-nl2vis?style=flat-square&amp;color=F59E0B&amp;label=%E2%98%85" alt="Stars"/></a> <a href="https://openreview.net/forum?id=lypVVJ4SRj"><img src="https://img.shields.io/badge/Project-Page-0284C7?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Project"/></a><br/>
+        <sub><b>核心标签：</b> <code>Execution-Verified NL2Vis</code> · <code>Multi-Agent Chart Code</code> · <code>VisEval</code> · <code>Render Rate vs Semantic Accuracy</code></sub><br/><br/>
+        构建带强制运行校验与结构检查的多智能体自然语言转可视化代码（NL2Vis）管线，在 VisEval 实证揭示了“成功出图率（143 vs 140 / 150）”与“图表类型/数据/排序严格正确率（82 vs 81 / 150）”及端到端时延（51s vs 9.3s）之间的关键权衡，强调评测需将可执行率与语义正确率分开报告。
+      </td>
+    </tr>
     <tr>
       <td width="52%" align="center" valign="middle"><a href="https://arxiv.org/abs/2611.10768"><img src="assets/teasers/blenderforge.jpg" width="480" alt="blenderforge"/></a></td>
       <td width="48%" align="left" valign="top">
@@ -789,6 +855,8 @@
 
 | 基准 / 数据集名称 | 时间 | 模态与目标代码表示 | 规模 / 任务构成 | 核心特色与资源链接 |
 |:---|:---:|:---|:---|:---|
+| **CVI-Bench (Code-Native VI)** | `2026.12` | `独立 Python / NumPy 固定画布` | 覆盖 9 大类视觉任务共 420 题 | 用真值参考程序将“画布能不能画出来”与“模型能不能推断出该画什么”分开评测 · [arXiv](https://arxiv.org/abs/2612.14575) · [GitHub](https://github.com/River-Zhang/cvi-base-harness) |
+| **Text2SVG-11K & Text2SVG-Bench** | `2026.12` | `学术方法文本 → 可编辑架构图 SVG` | 1.1 万科研框图与端口连线基准 | 将“箭头几何上有没有接上”与“逻辑关系上有没有接对”拆分为独立评测维度 · [arXiv](https://arxiv.org/abs/2612.11037) |
 | **GenEval2 / CIG Suite** | `2026.12` | `JS / Canvas2D / SVG / WebGL` | 800 组合提示词 + 35K 教师程序 | 面向代码生图（CIG）的组合语义对齐评测与蒸馏数据集 · [论文](https://arxiv.org/abs/2612.02434) · [主页](https://codeimagegen.github.io/) |
 | **SVGFaith** | `2026.11` | `Text-to-SVG 指标元评测` | 受控扰动与人工标注 SVG 对 | 双层元评测基准，检验现有 SVG 评测指标能否真实反映细粒度提示词忠实度 · [arXiv](https://arxiv.org/abs/2611.06048) |
 | **AgentDrawBench** | `2026.10` | `Canvas2D / SVG / Shapes / Blender` | 7 大视觉类别共 200 道作画任务 | 从结构核验清单、10 维感知质量与整体偏好全面评测编程智能体零样本生图能力 · [arXiv](https://arxiv.org/abs/2610.19025) · [主页](https://hengguangzhou.github.io/0shotdrawer/) |
@@ -840,6 +908,7 @@
 | **PGF / TikZ & Penrose** | 科学矢量图形语言 | `LaTeX TikZ / 声明式数学 DSL` → `矢量 PDF / SVG` | 出版级学术公式与科学几何示意图编译引擎（AutomaTikZ、DeTikZify、TikZilla、Feynman 等） | [PGF/TikZ](https://github.com/pgf-tikz/pgf) · [Penrose](https://github.com/penrose/penrose) |
 | **Matplotlib / Vega-Lite / D3.js** | 数据可视化与草图引擎 | `Python / JSON 规范 / 数据绑定 DOM` → `图表 / 草图` | 既用于科学图表代码生成（MatPlotAgent、VisCoder2），也常作为布局草图沙箱（如 CoCo） | [Matplotlib](https://github.com/matplotlib/matplotlib) · [Vega-Lite](https://github.com/vega/vega-lite) · [D3.js](https://github.com/d3/d3) |
 | **draw.io (`mxGraph`) & Mermaid** | 结构化流程图引擎 | `XML / 文本图描述` → `可交互编辑框图` | 天然兼容人类图形界面拖拽编辑的架构图/流程图后端（AutoFigure、Crafter、SAGE、OmniDiagram 等） | [draw.io](https://github.com/jgraph/drawio) · [Mermaid](https://github.com/mermaid-js/mermaid) |
+| **iso-topology** | 2.5D 等轴测架构图 SVG 引擎 | `D2 / YAML / JSON + 项目工程文件` → `架构图 SVG` | 支持单轴独立坐标修改与节点连线自动路由；留存项目文件即可实现“人工微调布局 ↔ Coding Agent 局部改标签不乱位置”的无缝协同交接 | [GitHub](https://github.com/NexusFox88/iso-topology) · [交接指南](https://iso-topology.mintlify.site/agent/skill-handoff) |
 | **`python-pptx` & Slidev** | 可编辑海报与幻灯片引擎 | `Python / HTML-Markdown` → `原生 PPTX / PDF` | 将智能体版面规划确定性编译为组件级可编辑的学术海报与演示文稿（Paper2Poster、PPTAgent 等） | [python-pptx](https://github.com/scanny/python-pptx) · [Slidev](https://github.com/slidevjs/slidev) |
 
 <p align="right"><a href="#toc">↑ 返回顶部</a></p>

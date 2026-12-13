@@ -48,7 +48,7 @@
       <text x="0" y="55">• Decoupled editable layers</text>
 
       <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
-      <text x="0" y="104" fill="#BE185D" font-weight="600">• GenClaw (2026)</text>
+      <text x="0" y="104" fill="#BE185D" font-weight="600">• GenClaw · Code as Pixels</text>
       <text x="0" y="122" fill="#BE185D" font-weight="600">• Editable Visual Design (2026)</text>
       <text x="0" y="140">• Nemotron-VisualCreation</text>
       <text x="0" y="158">• CoCo (ECCV'26) · Vec2Pix</text>
@@ -100,7 +100,7 @@
       <text x="0" y="55">• Introspective render critique</text>
 
       <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
-      <text x="0" y="104" fill="#0284C7" font-weight="600">• OmniSVG (NeurIPS'25)</text>
+      <text x="0" y="104" fill="#0284C7" font-weight="600">• Qwen-SVG · OmniSVG</text>
       <text x="0" y="122" fill="#0284C7" font-weight="600">• DuetSVG · IntroSVG (CVPR'26)</text>
       <text x="0" y="140">• Reason-SVG · InternSVG</text>
       <text x="0" y="158">• Render-in-the-Loop · RULER</text>
@@ -152,7 +152,7 @@
       <text x="0" y="55">• Procedural Blender &amp; 3D scenes</text>
 
       <text x="0" y="84" font-weight="700" fill="#0F172A">Representative Works:</text>
-      <text x="0" y="104" fill="#D97706" font-weight="600">• 3DCodeVerse · BlenderFORGE</text>
+      <text x="0" y="104" fill="#D97706" font-weight="600">• FigArchitect · PaperAvocado</text>
       <text x="0" y="122" fill="#D97706" font-weight="600">• TikZilla · OmniDiagram</text>
       <text x="0" y="140">• VisCoder2 · MM-ReCoder</text>
       <text x="0" y="158">• Code2World · ScreenCoder</text>

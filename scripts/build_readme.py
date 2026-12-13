@@ -22,7 +22,9 @@ VENUE_COLORS = {
     "ACM MM": "D97706",
     "TMLR": "059669",
     "TPAMI": "0F766E",
+    "Tech Report": "0284C7",
     "Tech Release": "0EA5E9",
+    "Open-Source": "10B981",
     "arXiv": "64748B",
 }
 
@@ -160,6 +162,8 @@ def render_paper_table(papers: list[dict], lang: str) -> str:
 
 BENCHMARKS_EN = """| Benchmark / Dataset | Year | Modality & Code Target | Scale / Tasks | Highlights & Links |
 |:---|:---:|:---|:---|:---|
+| **CVI-Bench (Code-Native VI)** | `2026.12` | `Standalone Python / NumPy Canvas` | 420 tasks across 9 vision categories | Separates canvas expressiveness (via oracle reference programs) from model visual reasoning · [arXiv](https://arxiv.org/abs/2612.14575) · [GitHub](https://github.com/River-Zhang/cvi-base-harness) |
+| **Text2SVG-11K & Text2SVG-Bench** | `2026.12` | `Academic Text → Editable SVG` | 11K diagrams + port-routing benchmark | Decouples geometric arrow attachment validity from semantic connection accuracy · [arXiv](https://arxiv.org/abs/2612.11037) |
 | **GenEval2 / CIG Suite** | `2026.12` | `JS / Canvas2D / SVG / WebGL` | 800 compositional prompts + 35K SFT programs | Compositional T2I evaluation & teacher program suite for Code-based Image Generation · [Paper](https://arxiv.org/abs/2612.02434) · [Page](https://codeimagegen.github.io/) |
 | **SVGFaith** | `2026.11` | `Text-to-SVG Evaluation` | Controlled & human-rated SVG pairs | Two-layer meta-evaluation testing whether SVG metrics capture fine-grained prompt faithfulness · [arXiv](https://arxiv.org/abs/2611.06048) |
 | **AgentDrawBench** | `2026.10` | `Canvas2D / SVG / Shapes / Blender` | 200 prompts across 7 visual families | Evaluates structural checklists, 10 perceptual rubrics, and holistic win rates of coding agents · [arXiv](https://arxiv.org/abs/2610.19025) · [Page](https://hengguangzhou.github.io/0shotdrawer/) |
@@ -191,6 +195,8 @@ BENCHMARKS_EN = """| Benchmark / Dataset | Year | Modality & Code Target | Scale
 
 BENCHMARKS_ZH = """| 基准 / 数据集名称 | 时间 | 模态与目标代码表示 | 规模 / 任务构成 | 核心特色与资源链接 |
 |:---|:---:|:---|:---|:---|
+| **CVI-Bench (Code-Native VI)** | `2026.12` | `独立 Python / NumPy 固定画布` | 覆盖 9 大类视觉任务共 420 题 | 用真值参考程序将“画布能不能画出来”与“模型能不能推断出该画什么”分开评测 · [arXiv](https://arxiv.org/abs/2612.14575) · [GitHub](https://github.com/River-Zhang/cvi-base-harness) |
+| **Text2SVG-11K & Text2SVG-Bench** | `2026.12` | `学术方法文本 → 可编辑架构图 SVG` | 1.1 万科研框图与端口连线基准 | 将“箭头几何上有没有接上”与“逻辑关系上有没有接对”拆分为独立评测维度 · [arXiv](https://arxiv.org/abs/2612.11037) |
 | **GenEval2 / CIG Suite** | `2026.12` | `JS / Canvas2D / SVG / WebGL` | 800 组合提示词 + 35K 教师程序 | 面向代码生图（CIG）的组合语义对齐评测与蒸馏数据集 · [论文](https://arxiv.org/abs/2612.02434) · [主页](https://codeimagegen.github.io/) |
 | **SVGFaith** | `2026.11` | `Text-to-SVG 指标元评测` | 受控扰动与人工标注 SVG 对 | 双层元评测基准，检验现有 SVG 评测指标能否真实反映细粒度提示词忠实度 · [arXiv](https://arxiv.org/abs/2611.06048) |
 | **AgentDrawBench** | `2026.10` | `Canvas2D / SVG / Shapes / Blender` | 7 大视觉类别共 200 道作画任务 | 从结构核验清单、10 维感知质量与整体偏好全面评测编程智能体零样本生图能力 · [arXiv](https://arxiv.org/abs/2610.19025) · [主页](https://hengguangzhou.github.io/0shotdrawer/) |
@@ -234,6 +240,7 @@ TOOLS_EN = """| Tool / Engine | Category | Input Representation → Output | Why
 | **PGF / TikZ & Penrose** | Scientific Vector DSLs | `LaTeX TikZ / Declarative Math DSL` → `Vector PDF / SVG` | Publication-grade mathematical and scientific diagram compilers (AutomaTikZ, DeTikZify, TikZilla, Feynman) | [PGF/TikZ](https://github.com/pgf-tikz/pgf) · [Penrose](https://github.com/penrose/penrose) |
 | **Matplotlib / Vega-Lite / D3.js** | Data Visualization | `Python / JSON Spec / Data-Driven DOM` → `Charts` | Standard programmatic plotting backends for CoCo, MatPlotAgent, VisCoder2, and MM-ReCoder | [Matplotlib](https://github.com/matplotlib/matplotlib) · [Vega-Lite](https://github.com/vega/vega-lite) · [D3.js](https://github.com/d3/d3) |
 | **draw.io (`mxGraph`) & Mermaid** | Structured Diagram XML/DSL | `XML / Markdown Graph Spec` → `Editable Diagrams` | Node-edge layout engines with native human GUI editors used in AutoFigure, Crafter, SAGE, and OmniDiagram | [draw.io](https://github.com/jgraph/drawio) · [Mermaid](https://github.com/mermaid-js/mermaid) |
+| **iso-topology** | 2.5D Isometric Architecture SVG | `D2 / YAML / JSON + Project State` → `Isometric SVG` | Renders structured specs into 2.5D architecture SVGs with axis-isolated layout edits and persistent project-file handoff between humans and coding agents | [GitHub](https://github.com/NexusFox88/iso-topology) · [Docs](https://iso-topology.mintlify.site/agent/skill-handoff) |
 | **`python-pptx` & Slidev** | Editable Deck / Poster Engines | `Python / HTML-Markdown` → `Native PPTX / PDF` | Deterministic layout compilers producing print-ready, element-editable posters and slides (Paper2Poster, PPTAgent, AutoPresent) | [python-pptx](https://github.com/scanny/python-pptx) · [Slidev](https://github.com/slidevjs/slidev) |"""
 
 TOOLS_ZH = """| 工具 / 渲染引擎 | 所属类别 | 输入程序表示 → 输出产物 | 在 Code-to-Image 研究中的核心作用 | 链接 |
@@ -250,6 +257,7 @@ TOOLS_ZH = """| 工具 / 渲染引擎 | 所属类别 | 输入程序表示 → �
 | **PGF / TikZ & Penrose** | 科学矢量图形语言 | `LaTeX TikZ / 声明式数学 DSL` → `矢量 PDF / SVG` | 出版级学术公式与科学几何示意图编译引擎（AutomaTikZ、DeTikZify、TikZilla、Feynman 等） | [PGF/TikZ](https://github.com/pgf-tikz/pgf) · [Penrose](https://github.com/penrose/penrose) |
 | **Matplotlib / Vega-Lite / D3.js** | 数据可视化与草图引擎 | `Python / JSON 规范 / 数据绑定 DOM` → `图表 / 草图` | 既用于科学图表代码生成（MatPlotAgent、VisCoder2），也常作为布局草图沙箱（如 CoCo） | [Matplotlib](https://github.com/matplotlib/matplotlib) · [Vega-Lite](https://github.com/vega/vega-lite) · [D3.js](https://github.com/d3/d3) |
 | **draw.io (`mxGraph`) & Mermaid** | 结构化流程图引擎 | `XML / 文本图描述` → `可交互编辑框图` | 天然兼容人类图形界面拖拽编辑的架构图/流程图后端（AutoFigure、Crafter、SAGE、OmniDiagram 等） | [draw.io](https://github.com/jgraph/drawio) · [Mermaid](https://github.com/mermaid-js/mermaid) |
+| **iso-topology** | 2.5D 等轴测架构图 SVG 引擎 | `D2 / YAML / JSON + 项目工程文件` → `架构图 SVG` | 支持单轴独立坐标修改与节点连线自动路由；留存项目文件即可实现“人工微调布局 ↔ Coding Agent 局部改标签不乱位置”的无缝协同交接 | [GitHub](https://github.com/NexusFox88/iso-topology) · [交接指南](https://iso-topology.mintlify.site/agent/skill-handoff) |
 | **`python-pptx` & Slidev** | 可编辑海报与幻灯片引擎 | `Python / HTML-Markdown` → `原生 PPTX / PDF` | 将智能体版面规划确定性编译为组件级可编辑的学术海报与演示文稿（Paper2Poster、PPTAgent 等） | [python-pptx](https://github.com/scanny/python-pptx) · [Slidev](https://github.com/slidevjs/slidev) |"""
 
 
@@ -276,7 +284,7 @@ def build_english(papers: list[dict]) -> str:
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-0F172A?style=flat-square" alt="English"/></a>
   <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-EA580C?style=flat-square" alt="简体中文"/></a>
   <a href="#papers"><img src="https://img.shields.io/badge/Featured_Works-{len(papers)}-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
-  <a href="#benchmarks"><img src="https://img.shields.io/badge/Benchmarks_%26_Datasets-28%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
+  <a href="#benchmarks"><img src="https://img.shields.io/badge/Benchmarks_%26_Datasets-30%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
   <a href="references.bib"><img src="https://img.shields.io/badge/BibTeX-Citations-2563EB?style=flat-square" alt="BibTeX"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-EC4899?style=flat-square" alt="PRs Welcome"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License"/></a>
@@ -304,8 +312,11 @@ def build_english(papers: list[dict]) -> str:
 
 ## 🔥 Recent Highlights (2025 – 2026)
 
+- **`[2026.12]`** 🎵 **[Qwen-SVG](https://arxiv.org/abs/2612.15631)** unifies editable typography/calligraphy, vector graphics, CSS/SVG motion, subtitles, and browser-JS-decoded MDCT audio inside a single pure-code SVG file ([GitHub](https://github.com/QwenLM/Qwen-SVG)).
+- **`[2026.12]`** 🧬 **[Code as Pixels](https://arxiv.org/abs/2612.17346)** & **[FigArchitect](https://arxiv.org/abs/2612.16979)** advance localized programmatic control—intervening mid-diffusion with Python pixel edits + region-only re-denoising, and repairing scientific figures at the individual object level.
+- **`[2026.12]`** 🧪 **[Code-Native Visual Intelligence](https://arxiv.org/abs/2612.14575)** & **[PaperAvocado](https://arxiv.org/abs/2612.11037)** decouple canvas expressiveness from visual reasoning across 420 standalone Python/NumPy drawing tasks and compile port-attached academic SVG diagrams.
 - **`[2026.12]`** 🚀 **[Pictor-27B (Code-based Image Generation)](https://arxiv.org/abs/2612.02434)** trains open-weight LLMs with SFT + GRPO and a joint **Image+Program Reward (IPR)** to write browser-rendered JavaScript visuals, matching or beating its teacher mix on GenEval2.
-- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** compresses `2048×2048` images into `1,024` optical tokens and decodes `10,000+` editable SVG tokens in real time with only `~0.5B` activated MoE parameters.
+- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** (& community **[Unlimited-SVG2Real](https://github.com/gulucaptain/Unlimited-SVG2Real)**) compresses `2048×2048` images into `1,024` optical tokens to decode `10,000+` editable SVG tokens with `~0.5B` active MoE parameters.
 - **`[2026.11]`** 🦖 **[CodingDINO](https://arxiv.org/abs/2611.40817)** extends DINO's consistency principle to executable programs across `SVG`, `HTML`, `Three.js`, `Blender`, and animations via multi-turn Agentic RL, ranking #1 on 10 of 12 headline metrics.
 - **`[2026.11]`** 🧩 **[Nemotron-Labs-VisualCreation](https://arxiv.org/abs/2611.31358)** unifies discrete raster tokens and explicit visual programs under a *Pixel as Code* agentic creation and targeted-repair harness.
 - **`[2026.10]`** 🎨 **[How Far Can Coding Agents Go in Visual Generation? (AgentDrawBench)](https://arxiv.org/abs/2610.19025)** systematically probes coding agents across 7 drawing harnesses and formulates the *Visual Language-of-Thought* hypothesis.
@@ -473,7 +484,7 @@ def build_chinese(papers: list[dict]) -> str:
   <a href="README.md"><img src="https://img.shields.io/badge/Lang-English-0F172A?style=flat-square" alt="English"/></a>
   <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-EA580C?style=flat-square" alt="简体中文"/></a>
   <a href="#papers"><img src="https://img.shields.io/badge/%E7%B2%BE%E9%80%89%E5%B7%A5%E4%BD%9C-{len(papers)}-0EA5E9?style=flat-square&logo=arxiv&logoColor=white" alt="Papers"/></a>
-  <a href="#benchmarks"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9B%86-28%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
+  <a href="#benchmarks"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9B%86-30%2B-8B5CF6?style=flat-square" alt="Benchmarks"/></a>
   <a href="references.bib"><img src="https://img.shields.io/badge/BibTeX-%E4%B8%80%E9%94%AE%E5%BC%95%E7%94%A8-2563EB?style=flat-square" alt="BibTeX"/></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-EC4899?style=flat-square" alt="PRs Welcome"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square" alt="License"/></a>
@@ -501,8 +512,11 @@ def build_chinese(papers: list[dict]) -> str:
 
 ## 🔥 近期重磅进展（2025 – 2026）
 
+- **`[2026.12]`** 🎵 **[Qwen-SVG](https://arxiv.org/abs/2612.15631)** 将排版/书法、矢量图形、关键帧动画、字幕及经浏览器 JavaScript 解码的 MDCT 声音统一在单个可直接打开的可编辑 SVG 源码文件中（[GitHub](https://github.com/QwenLM/Qwen-SVG)）。
+- **`[2026.12]`** 🧬 **[Code as Pixels](https://arxiv.org/abs/2612.17346)** 与 **[FigArchitect](https://arxiv.org/abs/2612.16979)** 推进局部代码级精修——前者在扩散中途用 Python 代码改预览图并仅对改动区继续去噪，后者将科研图拆为独立对象实现免整图重画的定向修复。
+- **`[2026.12]`** 🧪 **[Code-Native Visual Intelligence](https://arxiv.org/abs/2612.14575)** 与 **[PaperAvocado](https://arxiv.org/abs/2612.11037)** 在 420 道独立 Python/NumPy 作画题上解耦“画布表达上限”与“模型推理能力”，并通过端口路由编译器将论文方法文本编译为高连通度 SVG 架构图。
 - **`[2026.12]`** 🚀 **[Pictor-27B (Code-based Image Generation)](https://arxiv.org/abs/2612.02434)** 系统建立基于 JavaScript 浏览器渲染的代码生图（CIG）训练与评测体系，提出同时检视渲染图与源码的 **Image+Program Reward（IPR）** 强化学习奖励，在 GenEval2 上追平并超越教师模型组合。
-- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)** 通过光学视觉压缩将 `2048×2048` 图像浓缩为 `1024` 个视觉 Token，配合仅 `~0.5B` 激活参数的轻量 MoE 解码器实时生成超 `10,000` Token 的精细分层可编辑 SVG。
+- **`[2026.12]`** ⚡ **[Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)**（及衍生方案 **[Unlimited-SVG2Real](https://github.com/gulucaptain/Unlimited-SVG2Real)**）通过光学视觉压缩将 `2048×2048` 图像浓缩为 `1024` 个视觉 Token，配合仅 `~0.5B` 激活参数的轻量 MoE 解码器实时生成超 `10,000` Token 的精细分层可编辑 SVG。
 - **`[2026.11]`** 🦖 **[CodingDINO](https://arxiv.org/abs/2611.40817)** 将 DINO 的自监督一致性准则推广到跨 `SVG / HTML / Three.js / Blender / 动画` 的统一智能体强化学习（GRPO）中，在 6 大基准 12 项核心指标中斩获 10 项第一，单次直出即可保留 85.4% 多轮性能。
 - **`[2026.11]`** 🧩 **[Nemotron-Labs-VisualCreation](https://arxiv.org/abs/2611.31358)** 提出 *Pixel as Code* 智能体框架，在同一生成-渲染接口中打通离散视觉 Token 与结构化代码修复。
 - **`[2026.10]`** 🎨 **[How Far Can Coding Agents Go in Visual Generation? (AgentDrawBench)](https://arxiv.org/abs/2610.19025)** 在 7 种程序化绘画接口上全面评测通用编程智能体的零样本作画边界，提出“视觉思维语言（Visual Language-of-Thought）”假说。
